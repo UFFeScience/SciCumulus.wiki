@@ -1,6 +1,6 @@
 This page is organized in the following parts: an installation guide, an explanation to know how to configure the workflow specification file (in XML format file), a tutorial to invoke each SCC component and some examples of synthetic workflows using SCC.
 
-1. Installation guide  pdf
+1. [Installation Guide](https://github.com/UFFeScience/SciCumulus/blob/master/Documentation/execution-guide1.pdf)
 
 This document aims to present the installation process to execute SCC. The steps in this process are  characterized by program installations.
 
