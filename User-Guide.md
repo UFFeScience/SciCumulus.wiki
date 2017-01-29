@@ -12,11 +12,11 @@ This document shows how to configure workflows according to SCC specification. T
 
 This document presents how to execute SCC components.
 
-Database (SQL Script)
+For installing SciCumulus/C2 in your environment you will need to create the provenance database in a Database Management System and to download the following executable files (jar files):
 
-database.zip zip
+[Database (SQL Scripts)](https://github.com/UFFeScience/SciCumulus/blob/master/Database%20Schema/database.zip)
 
-Executable files
+# Executable files
 
 SCSetup.jar jar
 
