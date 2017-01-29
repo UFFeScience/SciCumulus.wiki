@@ -26,30 +26,30 @@ For installing SciCumulus/C2 in your environment you will need to create the pro
 
 [SciCumulus Query Processor](https://github.com/UFFeScience/SciCumulus/blob/master/Binaries/SCQP.jar)
 
-
+# Examples
 
 This section presents some examples of SCC, which are responsible to show the behavior of an operator or functionality. Also, each example has the description of this workflow in a document and the modeled workflow (XML files and other artifacts) below.
 
-Example 1 pdf  zip
+[Example 1](https://github.com/UFFeScience/SciCumulus/blob/master/Examples/example_1.zip)
 
          This modeled workflow is responsible to present an example of Map operator.
 
-Example 2 pdf  zip
+[Example 2](https://github.com/UFFeScience/SciCumulus/blob/master/Examples/example_2.zip)
 
          This modeled workflow is responsible to present an example of Split Map operator.
 
-Example 3 pdf  zip
+[Example 3](https://github.com/UFFeScience/SciCumulus/blob/master/Examples/example_3.zip)
 
          This modeled workflow is responsible to present an example of Filter operator.
 
-Example 4 pdf  zip
+[Example 4](https://github.com/UFFeScience/SciCumulus/blob/master/Examples/example_4.zip)
 
          This modeled workflow is responsible to present an example of Multiple Relation Query operator.
 
-Example 5 pdf  zip
+[Example 5](https://github.com/UFFeScience/SciCumulus/blob/master/Examples/example_5.zip)
+         
+          This modeled workflow is responsible to present an example of Reduce operator.
 
-         This modeled workflow is responsible to present an example of Reduce operator.
-
-Example 6 pdf zip 
+[Example 6](https://github.com/UFFeScience/SciCumulus/blob/master/Examples/example_6.zip)
 
          This modeled workflow is responsible to present an example of Extractor functionality.
