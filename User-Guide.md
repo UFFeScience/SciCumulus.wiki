@@ -1,0 +1,56 @@
+Starter Guide
+This page is organized in the following parts: an installation guide, an explanation to know how to configure the workflow specification file (in XML format file), a tutorial to invoke each SCC component and some examples of synthetic workflows using SCC.
+
+1. Installation guide  pdf
+
+This document aims to present the installation process to execute SCC. The steps in this process are  characterized by program installations.
+
+2. Workflow configuration guide pdf 
+
+This document shows how to configure workflows according to SCC specification. To do this, it is necessary to configure an XML file.
+
+3. Execution guide pdf 
+
+This document presents how to execute SCC components.
+
+Database (SQL Script)
+
+database.zip zip
+
+Executable files
+
+SCSetup.jar jar
+
+SCCore.jar jar
+
+SCQP.jar jar
+
+SCStarter.jar jar
+
+4. Examples
+
+This section presents some examples of SCC, which are responsible to show the behavior of an operator or functionality. Also, each example has the description of this workflow in a document and the modeled workflow (XML files and other artifacts) below.
+
+Example 1 pdf  zip
+
+         This modeled workflow is responsible to present an example of Map operator.
+
+Example 2 pdf  zip
+
+         This modeled workflow is responsible to present an example of Split Map operator.
+
+Example 3 pdf  zip
+
+         This modeled workflow is responsible to present an example of Filter operator.
+
+Example 4 pdf  zip
+
+         This modeled workflow is responsible to present an example of Multiple Relation Query operator.
+
+Example 5 pdf  zip
+
+         This modeled workflow is responsible to present an example of Reduce operator.
+
+Example 6 pdf zip 
+
+         This modeled workflow is responsible to present an example of Extractor functionality.
