@@ -1,4 +1,3 @@
-Starter Guide
 This page is organized in the following parts: an installation guide, an explanation to know how to configure the workflow specification file (in XML format file), a tutorial to invoke each SCC component and some examples of synthetic workflows using SCC.
 
 1. Installation guide  pdf
