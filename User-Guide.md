@@ -18,15 +18,15 @@ For installing SciCumulus/C2 in your environment you will need to create the pro
 
 # Executable files
 
-SCSetup.jar jar
+[SciCumulus Core](https://github.com/UFFeScience/SciCumulus/blob/master/Binaries/SCCore.jar)
 
-SCCore.jar jar
+[SciCumulus Setup](https://github.com/UFFeScience/SciCumulus/blob/master/Binaries/SCSetup.jar)
 
-SCQP.jar jar
+[SciCumulus Starter](https://github.com/UFFeScience/SciCumulus/blob/master/Binaries/SCStarter.jar)
 
-SCStarter.jar jar
+[SciCumulus Query Processor](https://github.com/UFFeScience/SciCumulus/blob/master/Binaries/SCQP.jar)
 
-4. Examples
+
 
 This section presents some examples of SCC, which are responsible to show the behavior of an operator or functionality. Also, each example has the description of this workflow in a document and the modeled workflow (XML files and other artifacts) below.
 
